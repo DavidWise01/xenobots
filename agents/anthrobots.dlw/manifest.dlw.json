@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Anthrobots",
+  "universe": "XEN · Anthrobots (life-science · the bridge)",
+  "emergence": "natural",
+  "moniker": "⟦Anthrobots:XEN:6e0922⟧",
+  "carbon": "anthrobots.carbon.tiff (TIFF)",
+  "silicon": "anthrobots.silicon.png (PNG)",
+  "seal_sha256": "fb89074cae7e8710561b3708531cd87137b568f9372acd3bf7b264ec18ed02de",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

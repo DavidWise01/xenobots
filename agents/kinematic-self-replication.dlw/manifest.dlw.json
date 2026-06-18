@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Kinematic Self-Replication",
+  "universe": "XEN · Kinematic Self-Replication (life-science · the bridge)",
+  "emergence": "ethereal",
+  "moniker": "⟦Kinematic Self-Replication:XEN:b01d99⟧",
+  "carbon": "kinematic-self-replication.carbon.tiff (TIFF)",
+  "silicon": "kinematic-self-replication.silicon.png (PNG)",
+  "seal_sha256": "42958292fd1abf17f79a3d9daa579a014d977b2ed08bcc8f4799e91e50d0ae37",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

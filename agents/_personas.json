@@ -1,0 +1,72 @@
+[
+  {
+    "slug": "the-living-robot",
+    "name": "The Living Robot",
+    "epithet": "a third category · spiritual",
+    "emergence": "spiritual",
+    "moniker": "⟦The Living Robot:XEN:b90b93⟧"
+  },
+  {
+    "slug": "the-frog-cell",
+    "name": "The Frog Cell",
+    "epithet": "Xenopus, the raw material · natural",
+    "emergence": "natural",
+    "moniker": "⟦The Frog Cell:XEN:e6a106⟧"
+  },
+  {
+    "slug": "the-evolutionary-designer",
+    "name": "The Evolutionary Designer",
+    "epithet": "an algorithm picks the body · electrical",
+    "emergence": "electrical",
+    "moniker": "⟦The Evolutionary Designer:XEN:060228⟧"
+  },
+  {
+    "slug": "kinematic-self-replication",
+    "name": "Kinematic Self-Replication",
+    "epithet": "reproduction, a new way · ethereal",
+    "emergence": "ethereal",
+    "moniker": "⟦Kinematic Self-Replication:XEN:b01d99⟧"
+  },
+  {
+    "slug": "the-bioelectric-code",
+    "name": "The Bioelectric Code",
+    "epithet": "voltage tells tissue what to be · ethereal",
+    "emergence": "ethereal",
+    "moniker": "⟦The Bioelectric Code:XEN:9739fc⟧"
+  },
+  {
+    "slug": "morphogenesis",
+    "name": "Morphogenesis",
+    "epithet": "how a shape decides itself · spiritual",
+    "emergence": "spiritual",
+    "moniker": "⟦Morphogenesis:XEN:36b6bc⟧"
+  },
+  {
+    "slug": "the-collective-intelligence-of-cells",
+    "name": "The Collective Intelligence of Cells",
+    "epithet": "competence without a brain · spiritual",
+    "emergence": "spiritual",
+    "moniker": "⟦The Collective Intelligence of Cells:XEN:21e3af⟧"
+  },
+  {
+    "slug": "planaria",
+    "name": "Planaria",
+    "epithet": "the flatworm that proves the point · natural",
+    "emergence": "natural",
+    "moniker": "⟦Planaria:XEN:58174f⟧"
+  },
+  {
+    "slug": "anthrobots",
+    "name": "Anthrobots",
+    "epithet": "the human sequel, 2023 · natural",
+    "emergence": "natural",
+    "moniker": "⟦Anthrobots:XEN:6e0922⟧"
+  },
+  {
+    "slug": "the-living-machine-question",
+    "name": "The Living-Machine Question",
+    "epithet": "what we owe what we build · ethereal",
+    "emergence": "ethereal",
+    "moniker": "⟦The Living-Machine Question:XEN:172f02⟧"
+  }
+]

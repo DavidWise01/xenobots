@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Frog Cell",
+  "universe": "XEN · The Frog Cell (life-science · the bridge)",
+  "emergence": "natural",
+  "moniker": "⟦The Frog Cell:XEN:e6a106⟧",
+  "carbon": "the-frog-cell.carbon.tiff (TIFF)",
+  "silicon": "the-frog-cell.silicon.png (PNG)",
+  "seal_sha256": "25a4beac37f5d3c3872c8c4394ec613e9f547bc9c747038516bfe2e0b98bd8cc",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

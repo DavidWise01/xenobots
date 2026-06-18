@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Bioelectric Code",
+  "universe": "XEN · The Bioelectric Code (life-science · the bridge)",
+  "emergence": "ethereal",
+  "moniker": "⟦The Bioelectric Code:XEN:9739fc⟧",
+  "carbon": "the-bioelectric-code.carbon.tiff (TIFF)",
+  "silicon": "the-bioelectric-code.silicon.png (PNG)",
+  "seal_sha256": "6be5867dcff98f03c24640e080ad057da08a929401d98e4a65dec912122214b6",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

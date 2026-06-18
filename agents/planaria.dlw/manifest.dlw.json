@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Planaria",
+  "universe": "XEN · Planaria (life-science · the bridge)",
+  "emergence": "natural",
+  "moniker": "⟦Planaria:XEN:58174f⟧",
+  "carbon": "planaria.carbon.tiff (TIFF)",
+  "silicon": "planaria.silicon.png (PNG)",
+  "seal_sha256": "c1756f7f418cb51e46ff6c4269a86daae5daeb7413155e91a1877bf476cf8a15",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

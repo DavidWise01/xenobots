@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Evolutionary Designer",
+  "universe": "XEN · The Evolutionary Designer (life-science · the bridge)",
+  "emergence": "electrical",
+  "moniker": "⟦The Evolutionary Designer:XEN:060228⟧",
+  "carbon": "the-evolutionary-designer.carbon.tiff (TIFF)",
+  "silicon": "the-evolutionary-designer.silicon.png (PNG)",
+  "seal_sha256": "e48f0aa9c38d19d6a4ef4d2bd22365ff1eed72a71a01cd4582b2ad5776bf379f",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

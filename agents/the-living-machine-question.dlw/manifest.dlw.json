@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Living-Machine Question",
+  "universe": "XEN · The Living-Machine Question (life-science · the bridge)",
+  "emergence": "ethereal",
+  "moniker": "⟦The Living-Machine Question:XEN:172f02⟧",
+  "carbon": "the-living-machine-question.carbon.tiff (TIFF)",
+  "silicon": "the-living-machine-question.silicon.png (PNG)",
+  "seal_sha256": "dde68ac975e2b9f8e76dbf9f40f3a5cb691211f44b167490af03b1620256039d",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}
